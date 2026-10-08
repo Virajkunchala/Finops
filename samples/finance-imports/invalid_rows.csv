@@ -1,0 +1,3 @@
+date,description,amount,direction,reference,counterparty
+2025-04-22,Valid sample deposit,1000.00,credit,TEST-VALID-01,Sample Customer
+not-a-date,Invalid sample transfer,750.00,sideways,TEST-INVALID-01,Sample Vendor

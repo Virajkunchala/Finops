@@ -1,0 +1,4 @@
+date,due_date,description,amount,reference,counterparty
+2025-04-05,2025-04-20,Design services - April,50000.00,INV-1001,Acme Retail
+2025-04-12,2025-04-27,Website maintenance,18000.00,INV-1002,Northwind Traders
+2025-04-15,2025-04-30,Branding workshop,27500.00,INV-1003,Contoso Foods

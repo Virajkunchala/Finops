@@ -1,0 +1,5 @@
+date,description,amount,direction,reference,counterparty
+2025-04-05,Customer payment - Acme Retail,50000.00,credit,INV-1001,Acme Retail
+2025-04-08,Cloud hosting payment,12500.00,debit,BILL-2001,Cloud Services India
+2025-04-11,Internet bill payment,2400.00,debit,OFFICE-EXP-01,Metro Broadband
+2025-04-21,Unmatched bank charge,325.00,debit,BANK-FEE-0421,City Bank
